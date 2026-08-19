@@ -1,4 +1,4 @@
-# pbl-sprint-aprendizado-maquinas-# Experimento de Modelagem com Árvores de Decisão
+# Experimento de Modelagem com Árvores de Decisão
 
 Este repositório contém a documentação técnica e experimental do desenvolvimento da primeira modelagem preditiva com Árvores de Decisão, avaliando conceitos de partição recursiva, pureza de nós, probabilidade estimada e *overfitting*.
 
