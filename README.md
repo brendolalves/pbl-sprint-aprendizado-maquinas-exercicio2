@@ -12,6 +12,8 @@ Este repositório contém a documentação técnica e experimental do desenvolvi
 
 ---
 
+## Realize o download do banco de dados em [download](https://s3.sa-east-1.amazonaws.com/ckan.saude.gov.br/SINAN/Dengue/csv/DENGBR25.csv.zip)
+
 ## 🛠️ Pipeline de Execução
 
 ```python
