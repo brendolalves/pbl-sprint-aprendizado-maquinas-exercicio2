@@ -57,3 +57,8 @@ plt.figure(figsize=(10, 6))
 plot_tree(tree_regularized, feature_names=X.columns, class_names=y.unique(), filled=True)
 plt.show()
 ```
+
+## Integrantes
+### Brendol Alves
+### Luiz Henrique
+### Mateus Bianchi
